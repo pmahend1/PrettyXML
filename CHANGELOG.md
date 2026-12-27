@@ -2,6 +2,10 @@
 
 ## Stable
 
+### 7.2.1: 26-Dec-2026
+
+- Package updates.
+
 ### 7.2.0: 27-Sep-2026
 
 - Fixed [Preserve New Lines](README.md#preserve-new-lines) dropping blank lines between elements since 6.9.0. Several blank lines in a row are kept as one.
