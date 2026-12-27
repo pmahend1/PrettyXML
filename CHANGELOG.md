@@ -2,6 +2,12 @@
 
 ## Stable
 
+### 7.2.1: 27-Dec-2026
+
+- Fixed non-ASCII characters being corrupted while formatting on Windows systems that don't use UTF-8 as the console encoding.
+- Updated XmlFormatter engine to v3.1.4.
+- Package updates.
+
 ### 7.2.0: 27-Sep-2026
 
 - Fixed [Preserve New Lines](README.md#preserve-new-lines) dropping blank lines between elements since 6.9.0. Several blank lines in a row are kept as one.

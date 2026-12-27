@@ -9,7 +9,7 @@
     },
     "readme": "https://github.com/pmahend1/PrettyXML/blob/main/README.md",
     "description": "XML formatter extension for Visual Studio Code. Formats XML documents just like Visual Studio.",
-    "version": "7.2.0",
+    "version": "7.2.1",
     "publisher": "PrateekMahendrakar",
     "repository": {
         "url": "https://github.com/pmahend1/prettyxml.git"
@@ -239,7 +239,7 @@
             }
         ]
     },
-    "packageManager": "pnpm@12.6.0",
+    "packageManager": "pnpm@12.31.0",
     "scripts": {
         "compile": "webpack --mode development",
         "watch": "webpack --mode development --watch",
@@ -251,18 +251,18 @@
     },
     "devDependencies": {
         "@stylistic/eslint-plugin": "^5.10.0",
-        "@types/node": "^24.19.0",
+        "@types/node": "^24.19.5",
         "@types/vscode": "^1.125.0",
-        "@vscode/vsce": "^4.0.0",
+        "@vscode/vsce": "^4.1.1",
         "esbuild": "^0.28.2",
-        "eslint": "^10.11.0",
-        "ovsx": "^1.2.0",
+        "eslint": "^10.17.0",
+        "ovsx": "^1.5.0",
         "ts-loader": "^9.6.2",
         "typescript": "^6.0.3",
-        "typescript-eslint": "^8.70.1",
-        "vitest": "^5.0.2",
-        "webpack": "^5.111.1",
-        "webpack-cli": "^7.2.3"
+        "typescript-eslint": "^8.77.0",
+        "vitest": "^5.1.2",
+        "webpack": "^5.114.4",
+        "webpack-cli": "^7.3.4"
     },
     "dependencies": {
         "compare-versions": "^6.1.1"
