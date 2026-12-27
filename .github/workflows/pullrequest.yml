@@ -120,7 +120,13 @@ jobs:
 
 
   test:
-    runs-on: windows-latest
+    strategy:
+      # A failure on one OS must not cancel the others, or it can't be told apart from a general one.
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+
+    runs-on: ${{ matrix.os }}
     steps:
       - name: Checkout branch
         uses: actions/checkout@v7
